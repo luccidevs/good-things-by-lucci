@@ -8,6 +8,8 @@ html, body {
     width: 100%;
     margin: 0;
     padding: 0;
+    overflow-x: clip;
+    max-width: 100%;
 }
 
 body {
@@ -560,10 +562,17 @@ a {
     padding-bottom: 3px;
 }
 
+
 /* PORTFOLIO SECTION */
+
+.portfolio {
+    padding: 110px 8%;
+    background-color: #EFE8DF;
+}
+
 .portfolio-image {
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 4 / 5;
     overflow: hidden;
     display: flex;
     justify-content: center;
@@ -611,16 +620,34 @@ a {
     margin: 25px auto 0;
 }
 
-/* Browser preview */
+/* PORTFOLIO GRID */
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.portfolio-card {
+    min-width: 0;
+}
+
+/* BROWSER PREVIEW */
+
 .mockup-browser {
-    width: 82%;
-    height: 78%;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    height: 90%;
     background-color: #F8F5F0;
     box-shadow: 0 12px 30px rgba(73, 60, 50, 0.15);
-    transition: transform 0.4s ease;
-
     overflow: hidden;
     position: relative;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.4s ease;
 }
 
 .portfolio-card:hover .mockup-browser {
@@ -629,6 +656,7 @@ a {
 
 .mockup-dots {
     display: flex;
+    flex-shrink: 0;
     gap: 5px;
     padding: 10px;
     border-bottom: 1px solid #E9DED2;
@@ -641,22 +669,38 @@ a {
     background-color: #C7B5A4;
 }
 
-/* MOCK UP CONTENT */
-/* Cafe Sunday */
+/* MOCKUP CONTENT */
+
 .mockup-cafe {
     background-color: #D8C7B6;
 }
 
-.mockup-cafe-content {
-    padding: 25px 20px;
+.mockup-garden {
+    background-color: #C6CBB6;
+}
+
+.mockup-studio {
+    background-color: #CBB9AD;
+}
+
+.mockup-cafe-content,
+.mockup-garden-content,
+.mockup-studio-content {
+    flex-shrink: 0;
+    padding: 20px 12px;
     text-align: center;
+}
+
+.mockup-cafe-content {
     color: #493C32;
 }
 
-.mockup-cafe-content img {
-    width: 75%;
-    height: 68%;
-    border-style: solid;
+.mockup-garden-content {
+    color: #354333;
+}
+
+.mockup-studio-content {
+    color: #493C32;
 }
 
 .mockup-cafe-content p,
@@ -690,33 +734,24 @@ a {
     letter-spacing: 1px;
 }
 
-/* The Good Garden */
-.mockup-garden {
-    background-color: #C6CBB6;
+/* WEBSITE SCREENSHOTS */
+
+.mockup-screenshot {
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+    padding: 0 10px;
 }
 
-.mockup-garden-content {
-    padding: 25px 20px;
-    text-align: center;
-    color: #354333;
+.mockup-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #D8C7B6;
 }
 
-.mockup-garden-content img {
-    width: 75%;
-    height: 68%;
-    border-style: solid;
-}
+/* PORTFOLIO DETAILS */
 
-/* Morrow Studio */
-.mockup-studio {
-    background-color: #CBB9AD;
-}
-
-.mockup-studio-content {
-    padding: 25px 20px;
-    text-align: center;
-    color: #493C32;
-}
 .portfolio-details {
     font-family: Arial, sans-serif;
     font-size: 14px;
@@ -724,6 +759,37 @@ a {
     color: #75685C;
     max-width: 480px;
     margin: auto 0;
+}
+
+/* VIEW SITE LINK */
+
+.view-site {
+    display: block;
+    width: fit-content;
+    margin: 18px auto 0;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #493C32;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    padding-top: 10px;
+    padding-bottom: 30px;
+}
+
+.view-site span {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.view-site:hover {
+    color: #A47D60;
+}
+
+.view-site:hover span {
+    transform: translateX(4px);
 }
 
 /* PRICING SECTION */
@@ -1355,24 +1421,9 @@ a {
     }
 }
 
-/* PREVENT WHOLE PAGE HORIZONTAL SCROLLING */
-
-html {
-    overflow-x: clip;
-    max-width: 100%;
-}
-
-body {
-    overflow-x: clip;
-    max-width: 100%;
-}
-
-
 /* MOBILE - 768px */
 
 @media (max-width: 768px) {
-
-    @media (max-width: 768px) {
 
     /* Keep carousel scrolling independent */
 
@@ -1382,8 +1433,6 @@ body {
         min-width: 0;
         overscroll-behavior-x: contain;
         touch-action: pan-x pan-y;
-    }
-
     }
 
     /* SERVICES */
@@ -1574,32 +1623,67 @@ body {
         padding: 80px 6%;
     }
 
-    /* PORTFOLIO */
+    
+/* PORTFOLIO */
 
-    .portfolio-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-    }
+.portfolio {
+    padding: 80px 6%;
+}
 
-    .portfolio-header h2 {
-        font-size: 2.8rem;
-    }
+.portfolio-header {
+    margin-bottom: 35px;
+}
 
-    /* CONTACT */
+.portfolio-header h2 {
+    font-size: 2.8rem;
+}
 
-    .contact {
-        padding: 80px 6%;
-    }
+/* MOBILE PORTFOLIO CAROUSEL */
 
-    .contact-container {
-        grid-template-columns: 1fr;
-        gap: 50px;
-    }
+.portfolio-grid {
+    display: flex;
+    gap: 18px;
+    width: calc(100% + 12%);
+    margin-left: -6%;
+    padding: 5px 6% 25px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-padding-left: 6%;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x pan-y;
+    scrollbar-width: none;
+}
 
-    .contact-content h2 {
-        font-size: 2.8rem;
-    }
+.portfolio-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.portfolio-card {
+    flex: 0 0 88%;
+    max-width: 420px;
+    min-width: 0;
+    scroll-snap-align: center;
+}
+
+/* LARGER MOBILE PREVIEW */
+
+.portfolio-image {
+    aspect-ratio: 4 / 5;
+}
+
+.mockup-browser {
+    width: 90%;
+    height: 90%;
+}
+
+.mockup-cafe-content,
+.mockup-garden-content,
+.mockup-studio-content {
+    padding: 25px 12px;
+}
+
 
     /* FOOTER */
 
@@ -1608,13 +1692,18 @@ body {
     }
 
     .footer-container {
+        display: flex;
         flex-direction: column;
+        align-items: flex-start;
         gap: 35px;
         padding-bottom: 45px;
     }
 
     .footer-links {
-        gap: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px 25px;
+        width: 100%;
     }
 
 }
@@ -1684,6 +1773,16 @@ body {
         height: 280px;
     }
 
+    /* PORTFOLIO */
+
+    .portfolio {
+        padding: 65px 6%;
+    }
+
+    .portfolio-header h2 {
+        font-size: 2.4rem;
+    }
+
     /* SMALL MOBILE PRICING */
 
     .pricing {
@@ -1696,12 +1795,6 @@ body {
 
     .pricing-card {
         flex-basis: 88%;
-    }
-
-    /* PORTFOLIO */
-
-    .portfolio-header h2 {
-        font-size: 2.4rem;
     }
 
     /* CONTACT */
@@ -1718,7 +1811,18 @@ body {
     /* FOOTER */
 
     .footer-links {
-        gap: 16px;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 16px;
+        width: 100%;
+        padding-bottom: 30px;
+        overflow: visible;
+    }
+
+    .footer-links a {
+        font-size: 0.9rem;
+        display: block;
+        line-height: 1.5;
     }
 
     .footer-bottom {
