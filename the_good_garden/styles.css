@@ -227,8 +227,6 @@ body {
     margin-top: 55px;
 }
 
-
-
 /* SERVICES SECTION */
 
 .services {
@@ -495,6 +493,7 @@ body {
 }
 
 /* TRUST SECTION */
+
 .trust {
     background-color: #223826;
     color: #F0F0E8;
@@ -569,7 +568,6 @@ body {
     font-size: 13px;
     line-height: 1.6;
 }
-
 
 /* FEATURED PROJECT */
 
@@ -1078,11 +1076,9 @@ body {
     color: #62665d;
 }
 
-
 /* =========================
    RESPONSIVE STYLES
 ========================= */
-
 
 /* TABLET - 900PX */
 @media (max-width: 900px) {

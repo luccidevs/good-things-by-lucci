@@ -60,8 +60,7 @@ a {
     color: #777e78;
 }
 
-
-/* HERO */
+/* HERO SECTION */
 
 .hero {
     min-height: calc(100vh - 85px);
@@ -87,6 +86,8 @@ a {
     position: relative;
     display: flex;
     align-items: center;
+    justify-content: center;
+    width: 100%;
 }
 
 .hero-title {
@@ -298,7 +299,6 @@ a {
     }
 }
 
-
 /* GLITCH EFFECT */
 
 .glitch {
@@ -375,7 +375,6 @@ a {
     }
 }
 
-
 /* DIGITAL INTERFERENCE */
 
 .hero::before {
@@ -436,17 +435,6 @@ a {
     }
 }
 
-
-@media (max-width: 768px) {
-    .hero-visual {
-        width: 250px;
-        height: 250px;
-        left: 55%;
-        top: 45%;
-    }
-}
-
-
 /* SELECTED EXPERIMENTS */
 
 .experiments {
@@ -490,7 +478,6 @@ a {
     margin-bottom: 5px;
 }
 
-
 /* EXPERIMENT GRID */
 
 .experiment-grid {
@@ -511,7 +498,6 @@ a {
 .experiment-small:nth-child(3) {
     margin-top: 0;
 }
-
 
 /* ARTWORK AREAS */
 
@@ -548,7 +534,6 @@ a {
     letter-spacing: -6px;
     z-index: 3;
 }
-
 
 /* PROJECT 01 */
 
@@ -589,7 +574,6 @@ a {
     }
 }
 
-
 /* PROJECT 02 */
 
 .art-blue {
@@ -621,7 +605,6 @@ a {
     }
 }
 
-
 /* PROJECT 03 */
 
 .art-orange {
@@ -638,7 +621,6 @@ a {
     text-shadow: 7px 7px 0 rgba(255,220,80,0.7);
     text-align: center;
 }
-
 
 /* PROJECT DETAILS */
 
@@ -670,7 +652,6 @@ a {
 .experiment-card:hover .experiment-art {
     filter: brightness(1.15);
 }
-
 
 /* CAPABILITIES */
 
@@ -716,7 +697,6 @@ a {
     line-height: 1.7;
     margin-bottom: 5px;
 }
-
 
 /* SERVICE LIST */
 
@@ -773,7 +753,6 @@ a {
     font-size: 24px;
 }
 
-
 /* FLOATING PREVIEWS */
 
 .capability-preview {
@@ -816,7 +795,6 @@ a {
     letter-spacing: -4px;
 }
 
-
 /* PREVIEW DESIGNS */
 
 .preview-web {
@@ -835,7 +813,6 @@ a {
     color: #151515;
 }
 
-
 /* BOTTOM */
 
 .capabilities-bottom {
@@ -843,9 +820,6 @@ a {
     margin-top: 100px;
     padding-top: 20px;
 }
-
-/* STUDIO */
-
 
 /* STUDIO SECTION */
 
@@ -897,7 +871,6 @@ a {
     color: transparent;
     -webkit-text-stroke: 1.5px #f1f2ec;
 }
-
 
 /* STUDIO IMAGE */
 
@@ -981,7 +954,6 @@ a {
     color: #777e78;
 }
 
-
 /* DESCRIPTION */
 
 .studio-description {
@@ -1007,7 +979,6 @@ a {
     margin: 0;
 }
 
-
 /* FOOTER LABEL */
 
 .studio-footer {
@@ -1020,11 +991,6 @@ a {
     color: #777e78;
 }
 
-
-
-
-/* FOOTER LABEL */
-
 .experiments-footer {
     display: flex;
     justify-content: space-between;
@@ -1036,167 +1002,6 @@ a {
     letter-spacing: 1px;
     color: #777e78;
 }
-
-/* CAPABILITIES MOBILE RESPONSIVENESS */
-
-@media (max-width: 768px) {
-
-    .experiments {
-        padding: 75px 5%;
-    }
-
-    .section-heading {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 25px;
-        margin-bottom: 40px;
-    }
-
-    .section-heading > p {
-        max-width: 320px;
-    }
-
-    .experiment-grid {
-        grid-template-columns: 1fr;
-        gap: 45px;
-    }
-
-    .experiment-large {
-        grid-row: auto;
-    }
-
-    .experiment-large .experiment-art {
-        aspect-ratio: 1.1 / 1;
-    }
-
-    .experiment-art {
-        aspect-ratio: 1.2 / 1;
-    }
-
-    .experiments-footer {
-        gap: 20px;
-        flex-wrap: wrap;
-        line-height: 1.6;
-    }
-
-    .art-number {
-        font-size: 50px;
-    }
-}
-
-@media (max-width: 420px) {
-    .section-heading h2 {
-        font-size: 48px;
-    }
-
-    .project-info h3 {
-        font-size: 16px;
-    }
-
-    .art-label {
-        font-size: 8px;
-    }
-}
-
-
-@media (max-width: 768px) {
-
-    .capabilities {
-        padding: 75px 5%;
-    }
-
-    .capabilities-intro {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 25px;
-        margin: 65px 0;
-    }
-
-    .capabilities-intro h2 {
-        font-size: 14vw;
-    }
-
-    .capability-item {
-        grid-template-columns: 30px 1fr 25px;
-        gap: 12px;
-        padding: 23px 0;
-    }
-
-    .capability-item h3 {
-        font-size: clamp(21px, 5vw, 32px);
-        letter-spacing: -1px;
-    }
-
-    .cap-description {
-        display: none;
-    }
-
-    .capability-preview {
-        display: none;
-    }
-
-    .capabilities-bottom {
-        gap: 15px;
-        flex-wrap: wrap;
-        margin-top: 65px;
-    }
-}
-
-/*MOBILE STUDIO */
-
-
-@media (max-width: 768px) {
-
-    .studio {
-        padding: 75px 5%;
-    }
-
-    .studio-topline {
-        gap: 20px;
-        font-size: 8px;
-    }
-
-    .studio-content {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        margin-top: 65px;
-    }
-
-    .studio-heading h2 {
-        font-size: 14vw;
-    }
-
-    .studio-image {
-        aspect-ratio: 1.1 / 1;
-    }
-
-    .studio-description {
-        grid-template-columns: 1fr 1fr;
-        gap: 25px;
-        margin-top: 75px;
-    }
-
-    .studio-description-index {
-        grid-column: 1 / -1;
-    }
-
-    .studio-footer {
-        gap: 20px;
-        flex-wrap: wrap;
-        line-height: 1.6;
-    }
-}
-
-@media (max-width: 420px) {
-    .studio-description {
-        grid-template-columns: 1fr;
-    }
-
-    .studio-description-index {
-        grid-column: auto;
-    }
-}
-
 
 /* CONTACT SECTION */
 .contact {
@@ -1320,56 +1125,23 @@ a {
     vertical-align: top;
 }
 
-/* MOBILE */
-@media (max-width: 700px) {
-    .contact {
-        padding: 25px 5% 0;
-    }
 
-    .contact-top {
-        font-size: 9px;
-        gap: 15px;
-    }
-
-    .contact-main {
-        padding: 100px 0 90px;
-    }
-
-    .contact-main h2 {
-        font-size: clamp(54px, 13vw, 90px);
-        margin-bottom: 45px;
-    }
-
-    .contact-main h2 span {
-        -webkit-text-stroke: 1px #101211;
-    }
-
-    .contact-email {
-        font-size: 12px;
-        gap: 10px;
-    }
-
-    .contact-bottom {
-        gap: 20px;
-    }
-
-    .footer {
-        flex-wrap: wrap;
-        gap: 15px;
-    }
-
-    .footer p {
-        font-size: 8px;
-    }
-}
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
 
 
-/* GENERAL MOBILE FIXES */
+/* TABLET & MOBILE - 768PX */
+
 @media (max-width: 768px) {
+
+    /* GENERAL */
 
     body {
         overflow-x: hidden;
     }
+
+    /* HEADER */
 
     .site-header {
         height: 70px;
@@ -1393,6 +1165,7 @@ a {
     }
 
     /* HERO */
+
     .hero {
         min-height: auto;
         padding: 30px 5% 45px;
@@ -1459,12 +1232,29 @@ a {
     }
 
     /* EXPERIMENTS */
+
     .experiments {
         padding: 75px 5%;
     }
 
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        margin-bottom: 40px;
+    }
+
+    .section-heading > p {
+        max-width: 320px;
+    }
+
     .experiment-grid {
+        grid-template-columns: 1fr;
         gap: 40px;
+    }
+
+    .experiment-large {
+        grid-row: auto;
     }
 
     .experiment-large .experiment-art {
@@ -1475,12 +1265,26 @@ a {
         aspect-ratio: 1.2 / 1;
     }
 
+    .experiments-footer {
+        gap: 20px;
+        flex-wrap: wrap;
+        line-height: 1.6;
+    }
+
+    .art-number {
+        font-size: 50px;
+    }
+
     /* CAPABILITIES */
+
     .capabilities {
         padding: 75px 5%;
     }
 
     .capabilities-intro {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
         margin: 60px 0;
     }
 
@@ -1491,34 +1295,75 @@ a {
     .capability-item {
         grid-template-columns: 25px 1fr 20px;
         gap: 10px;
+        padding: 23px 0;
     }
 
     .capability-item h3 {
         font-size: clamp(20px, 5vw, 32px);
+        letter-spacing: -1px;
+    }
+
+    .cap-description,
+    .capability-preview {
+        display: none;
+    }
+
+    .capabilities-bottom {
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-top: 65px;
     }
 
     /* STUDIO */
+
     .studio {
         padding: 75px 5%;
     }
 
+    .studio-topline {
+        gap: 20px;
+        font-size: 8px;
+    }
+
     .studio-content {
-        margin-top: 60px;
+        grid-template-columns: 1fr;
         gap: 30px;
+        margin-top: 60px;
     }
 
     .studio-heading h2 {
         font-size: clamp(48px, 12vw, 85px);
     }
 
+    .studio-image {
+        aspect-ratio: 1.1 / 1;
+    }
+
     .studio-description {
-        margin-top: 65px;
+        grid-template-columns: 1fr 1fr;
         gap: 25px;
+        margin-top: 65px;
+    }
+
+    .studio-description-index {
+        grid-column: 1 / -1;
+    }
+
+    .studio-footer {
+        gap: 20px;
+        flex-wrap: wrap;
+        line-height: 1.6;
     }
 
     /* CONTACT */
+
     .contact {
         padding: 25px 5% 0;
+    }
+
+    .contact-top {
+        font-size: 9px;
+        gap: 15px;
     }
 
     .contact-main {
@@ -1530,6 +1375,10 @@ a {
         margin-bottom: 40px;
     }
 
+    .contact-main h2 span {
+        -webkit-text-stroke: 1px #101211;
+    }
+
     .contact-email {
         font-size: clamp(10px, 2.8vw, 14px);
         gap: 10px;
@@ -1538,13 +1387,25 @@ a {
     .contact-bottom {
         gap: 20px;
     }
+
+    /* FOOTER */
+
+    .footer {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .footer p {
+        font-size: 8px;
+    }
 }
 
+/* SMALL PHONES - 420PX */
 
-/* SMALL PHONES */
 @media (max-width: 420px) {
 
     /* HEADER */
+
     .site-header {
         padding: 0 4%;
     }
@@ -1563,6 +1424,7 @@ a {
     }
 
     /* HERO */
+
     .hero-topline {
         font-size: 7px;
         letter-spacing: 1px;
@@ -1584,23 +1446,19 @@ a {
     }
 
     /* SECTION HEADINGS */
+
     .section-heading h2 {
         font-size: 44px;
     }
 
-    .capabilities-intro h2 {
-        font-size: 12vw;
-    }
-
-    .studio-heading h2 {
-        font-size: 12vw;
-    }
-
+    .capabilities-intro h2,
+    .studio-heading h2,
     .contact-main h2 {
         font-size: 12vw;
     }
 
-    /* SECTION DETAILS */
+    /* STUDIO */
+
     .studio-description {
         grid-template-columns: 1fr;
     }
@@ -1608,6 +1466,8 @@ a {
     .studio-description-index {
         grid-column: auto;
     }
+
+    /* CONTACT */
 
     .contact-top {
         font-size: 7px;
@@ -1618,6 +1478,8 @@ a {
         font-size: 9px;
     }
 
+    /* FOOTER */
+
     .footer {
         gap: 12px;
     }
@@ -1626,6 +1488,7 @@ a {
         font-size: 7px;
     }
 }
+
 
 
 
